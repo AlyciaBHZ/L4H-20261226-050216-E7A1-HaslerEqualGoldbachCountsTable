@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-050216-E7A1-HaslerEqualGoldbachCountsTable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "897310d26db95ec1a267944ee999e9336ab32af7d34052037d0995e0df65b387",
+      "source": {
+        "revision": "4eabf57529aa03db0b53a5590e63460bcdd6fc6b",
+        "path": "README.md",
+        "sha256": "e866e73f2b24e5023f74ec63c117bfd43ceb9e71ba53f236f0b2e55cab2bc758",
+        "authors": [
+          "M. F. Hasler"
+        ],
+        "locator": "M. F. Hasler, OEIS A364166, revision six, lines two through five, the displayed indices and the defining comparison.",
+        "prior_credit": "M. F. Hasler supplied the list. The counting convention follows the entry by N. J. A. Sloane. H. J. Smith and T. D. Noe supplied comparison data."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $k$, let $G(k)$ be the number of unordered pairs of odd primes $p\\le q$ with $p+q=2k$. Equal primes are allowed.\n\nThe integers $1\\le k\\le 1972$ for which $G(k)=G(k+1)$ are precisely the following $55$ indices in increasing order.\n\n$1, 3, 7, 8, 9, 11, 12$  \n$17, 37, 58, 88, 103, 112, 118$  \n$160, 196, 226, 247, 277, 283, 343$  \n$382, 415, 455, 463, 502, 523, 532$  \n$553, 592, 598, 613, 652, 667, 670$  \n$682, 697, 751, 770, 817, 895, 901$  \n$1012, 1018, 1048, 1123, 1153, 1198, 1318$  \n$1393, 1420, 1708, 1831, 1942, 1972$",
+          "title": "Hasler’s first indices with equal Goldbach counts at successive even numbers",
+          "value": "The exact list includes zero counts at the beginning and checks that no intermediate index was skipped."
+        },
+        "zh": {
+          "statement": "对正整数 $k$，记 $G(k)$ 为满足 $p+q=2k$ 且 $p\\le q$ 的奇素数对的个数。允许两素数相等，交换顺序只计一次。\n\n在 $1\\le k\\le 1972$ 中，满足 $G(k)=G(k+1)$ 的全部下标从小到大恰为以下 $55$ 个。\n\n$1, 3, 7, 8, 9, 11, 12$  \n$17, 37, 58, 88, 103, 112, 118$  \n$160, 196, 226, 247, 277, 283, 343$  \n$382, 415, 455, 463, 502, 523, 532$  \n$553, 592, 598, 613, 652, 667, 670$  \n$682, 697, 751, 770, 817, 895, 901$  \n$1012, 1018, 1048, 1123, 1153, 1198, 1318$  \n$1393, 1420, 1708, 1831, 1942, 1972$",
+          "title": "Hasler 的相邻偶数哥德巴赫分拆数相等的首批下标",
+          "value": "这份完整列表包括开头分拆数为零的情况，还要核验相邻两项之间没有遗漏。"
+        }
+      }
+    }
+  }
 }
