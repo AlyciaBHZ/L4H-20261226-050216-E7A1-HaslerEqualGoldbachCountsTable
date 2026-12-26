@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "897310d26db95ec1a267944ee999e9336ab32af7d34052037d0995e0df65b387",
-      "source": {
-        "revision": "4eabf57529aa03db0b53a5590e63460bcdd6fc6b",
-        "path": "README.md",
-        "sha256": "e866e73f2b24e5023f74ec63c117bfd43ceb9e71ba53f236f0b2e55cab2bc758",
-        "authors": [
-          "M. F. Hasler"
-        ],
-        "locator": "M. F. Hasler, OEIS A364166, revision six, lines two through five, the displayed indices and the defining comparison.",
-        "prior_credit": "M. F. Hasler supplied the list. The counting convention follows the entry by N. J. A. Sloane. H. J. Smith and T. D. Noe supplied comparison data."
-      },
       "reading": {
         "en": {
           "statement": "For each positive integer $k$, let $G(k)$ be the number of unordered pairs of odd primes $p\\le q$ with $p+q=2k$. Equal primes are allowed.\n\nThe integers $1\\le k\\le 1972$ for which $G(k)=G(k+1)$ are precisely the following $55$ indices in increasing order.\n\n$1, 3, 7, 8, 9, 11, 12$  \n$17, 37, 58, 88, 103, 112, 118$  \n$160, 196, 226, 247, 277, 283, 343$  \n$382, 415, 455, 463, 502, 523, 532$  \n$553, 592, 598, 613, 652, 667, 670$  \n$682, 697, 751, 770, 817, 895, 901$  \n$1012, 1018, 1048, 1123, 1153, 1198, 1318$  \n$1393, 1420, 1708, 1831, 1942, 1972$",
@@ -35,7 +23,43 @@
           "title": "Hasler 的相邻偶数哥德巴赫分拆数相等的首批下标",
           "value": "这份完整列表包括开头分拆数为零的情况，还要核验相邻两项之间没有遗漏。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Both of the first two counts vanish. At the upper endpoint the comparison must include the count for index 1973.",
+        "correspondence": {
+          "conclusion": "The stated strictly increasing list of length fifty-five contains precisely the indices where consecutive counts agree.",
+          "correspondence": "Count the smaller prime between three and the index inclusive. Its complement is at least as large and odd, and subtraction cannot truncate in this range. Each admissible unordered pair has exactly one such smaller entry. Testing the next index as well requires three equal counts.",
+          "definitions": "Positive integer indices and unordered pairs of odd primes, including pairs of identical primes.",
+          "hypotheses": "Positive indices up to and including 1972.",
+          "reviewer": "site-review-ihttKkvO9-3OLGpKU2sPVcjgJunXdzkuvmDvXHoBgEs",
+          "scope": "Both of the first two counts vanish. At the upper endpoint the comparison must include the count for index 1973.",
+          "source_statement": "For each positive integer $k$, let $G(k)$ be the number of unordered pairs of odd primes $p\\le q$ with $p+q=2k$. Equal primes are allowed.\n\nThe integers $1\\le k\\le 1972$ for which $G(k)=G(k+1)$ are precisely the following $55$ indices in increasing order.\n\n$1, 3, 7, 8, 9, 11, 12$  \n$17, 37, 58, 88, 103, 112, 118$  \n$160, 196, 226, 247, 277, 283, 343$  \n$382, 415, 455, 463, 502, 523, 532$  \n$553, 592, 598, 613, 652, 667, 670$  \n$682, 697, 751, 770, 817, 895, 901$  \n$1012, 1018, 1048, 1123, 1153, 1198, 1318$  \n$1393, 1420, 1708, 1831, 1942, 1972$"
+        },
+        "dependencies": "Natural primality, finite range, filter, cardinality, comparison and list membership.",
+        "domains": "Positive integer indices and unordered pairs of odd primes, including pairs of identical primes.",
+        "evidence": {
+          "audit_sha256": "92b2b52f0d57ac4e9e5d9434b599549522055eb3de63bf67b7e04eba5ea5ea21",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2590900c2a09dba8e9c35f786fffcabedf30002d40f51f22b0a59eae39c3bb17"
+        },
+        "nonvacuity": "At indices eleven, twelve and thirteen the counts are all three. This run ends exactly at the even number twenty-six.",
+        "preparer": "site-publication-4eabf57529aa03db0b53a5590e63460bcdd6fc6b",
+        "reviewer": "site-review-ihttKkvO9-3OLGpKU2sPVcjgJunXdzkuvmDvXHoBgEs",
+        "source_sha256": "e866e73f2b24e5023f74ec63c117bfd43ceb9e71ba53f236f0b2e55cab2bc758",
+        "target_digest": "897310d26db95ec1a267944ee999e9336ab32af7d34052037d0995e0df65b387"
+      },
+      "source": {
+        "authors": [
+          "M. F. Hasler"
+        ],
+        "locator": "M. F. Hasler, OEIS A364166, revision six, lines two through five, the displayed indices and the defining comparison.",
+        "path": "README.md",
+        "prior_credit": "M. F. Hasler supplied the list. The counting convention follows the entry by N. J. A. Sloane. H. J. Smith and T. D. Noe supplied comparison data.",
+        "revision": "4eabf57529aa03db0b53a5590e63460bcdd6fc6b",
+        "sha256": "e866e73f2b24e5023f74ec63c117bfd43ceb9e71ba53f236f0b2e55cab2bc758"
+      },
+      "state": "ready",
+      "target_digest": "897310d26db95ec1a267944ee999e9336ab32af7d34052037d0995e0df65b387"
     }
   }
 }
