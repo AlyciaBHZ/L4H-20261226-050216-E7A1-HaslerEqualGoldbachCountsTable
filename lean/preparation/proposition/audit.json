@@ -1,0 +1,133 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At index three the partition into two threes is counted by the upper endpoint of the range.",
+      "clause": "unordered",
+      "conclusion": "Distinct orders of the same pair give a single representative. The equal-addend pair is allowed.",
+      "definitions": "The smaller addend is the representative of an unordered pair, whose other addend is determined by subtraction.",
+      "dependencies": "The natural interval from zero through the half, filtered by the lower bound three, equals the pinned definition’s interval.",
+      "hypotheses": "The bound on the first addend guarantees that it does not exceed the complementary addend.",
+      "nonvacuity": "The count at index four includes three and five once, rather than counting both orders.",
+      "quantifiers": "Each potential first addend is tested once in a finite range that includes the half of the target total.",
+      "scope_and_credit": "This matches the unordered odd-prime convention named by Hasler through A002375.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index two the possibility of two plus two is excluded, giving count zero.",
+      "clause": "prime",
+      "conclusion": "The allowed first entries are exactly the potential smaller odd primes.",
+      "definitions": "The first addend is a natural prime at least three, so the only even prime is excluded.",
+      "dependencies": "The standard Nat.Prime predicate and the lower bound give the intended odd-prime test.",
+      "hypotheses": "A lower bound of three applies before considering the complement.",
+      "nonvacuity": "At index three the prime three is permitted and gives a genuine partition with equal addends.",
+      "quantifiers": "Primality is required for each candidate first addend in the filtered set.",
+      "scope_and_credit": "Line five mentions two odd primes, and the linked A002375 definition spells out the same condition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index three the complement of three is three, and at index four its complement is five.",
+      "clause": "complement",
+      "conclusion": "A prime complement in this range is odd and gives the required pair whose sum is twice the index.",
+      "definitions": "The complement is twice the index minus the first prime, interpreted in natural arithmetic.",
+      "dependencies": "The prime test, inclusive upper bound on the first addend and natural subtraction jointly encode the source condition.",
+      "hypotheses": "The first prime is at most half the even total, so subtraction is exact and the complement is at least the first prime.",
+      "nonvacuity": "At index eleven the complements of three, five and eleven produce the three counted pairs.",
+      "quantifiers": "For each surviving first addend, the complement is computed for the same even total.",
+      "scope_and_credit": "This is the decomposition into a sum of two odd primes on line five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The function gives zero for the first two indices and one for the third.",
+      "clause": "count",
+      "conclusion": "The function agrees with the A002375 convention, including zero, equal-addend cases and unorderedness.",
+      "definitions": "It is the cardinality of a filtered finite set of smaller addends, with one addend for each qualifying pair.",
+      "dependencies": "The Lean definition is equivalent to the cited finite interval definition after filtering out smaller naturals.",
+      "hypotheses": "No positivity assumption about the count is needed. The publication restricts the index to positive values.",
+      "nonvacuity": "The independent direct enumeration and the 20000-row companion table agree on the boundary values.",
+      "quantifiers": "The function returns a count separately at each natural index and can then be compared at successive indices.",
+      "scope_and_credit": "A002375 is the count incorporated by Hasler’s membership rule, with comparison data credited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first entry is one, which compares two zeros, and the first row ends at 343.",
+      "clause": "row0",
+      "conclusion": "All twenty-one literals in the Lean block match the exact source row and the replay.",
+      "definitions": "The numerals are the indices at which equality is tested, rather than the prime-pair counts.",
+      "dependencies": "The source line and the corresponding Lean list slice were compared as ordered integers.",
+      "hypotheses": "Each named index lies in the positive interval and uses the count at its successor.",
+      "nonvacuity": "The direct calculation also gives equality at eleven and twelve, both present in the first block.",
+      "quantifiers": "The first printed source row contributes its twenty-one indices to the ordered list.",
+      "scope_and_credit": "The initial displayed block is attributed to Hasler at the specified revision.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The block begins after 343 and ends before the leading index 770 of the last row.",
+      "clause": "row1",
+      "conclusion": "The Lean slice agrees at every position with the source and the recomputation.",
+      "definitions": "It contains the positive equality indices beginning at 382 and ending at 751.",
+      "dependencies": "Parsing the source row and the target literals separately checks the exact integers in this block.",
+      "hypotheses": "The fixed membership rules and the same count convention apply throughout this block.",
+      "nonvacuity": "Each value in this block is reproduced by the independent direct-count membership test.",
+      "quantifiers": "The second source row contributes seventeen successive positions in the ordered list.",
+      "scope_and_credit": "The row is the second of the source’s three numerical lines, with its order preserved.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The last transition at 1972 requires computing the count at 1973, which is 52.",
+      "clause": "row2",
+      "conclusion": "All seventeen literals in the last block match the fixed entry and the independent arithmetic replay.",
+      "definitions": "The continuation starts with 770 and ends with 1972 in the Lean list.",
+      "dependencies": "The ordered source line and the complete candidate table through the successor of the endpoint supply independent evidence.",
+      "hypotheses": "The same positive-index comparison selects these values, including its final endpoint.",
+      "nonvacuity": "The replay finds the equality at 1972 and checks all intervening indices along the way.",
+      "quantifiers": "The third source row fixes the seventeen final positions of the asserted ordered list.",
+      "scope_and_credit": "Hasler’s final printed block bounds the formalized prefix without asserting later entries.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first two entries are one and three, and the final two are 1942 and 1972 in that order.",
+      "clause": "order",
+      "conclusion": "Strict order preserves the stated sequence order and excludes duplicate indices.",
+      "definitions": "Pairwise strict less-than is numerical order on natural indices, not lexical order on the displayed text.",
+      "dependencies": "Comparing adjacent increasing entries of the actual list establishes pairwise order by transitivity.",
+      "hypotheses": "The finite list has length fifty-five and is evaluated independently of the computed equality predicate.",
+      "nonvacuity": "The independently generated list visits positive indices in order and reproduces all fifty-five values.",
+      "quantifiers": "The list condition compares every earlier position with every later position.",
+      "scope_and_credit": "The sequence’s offset and printed ordering supply the order and the first positive index.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is the first tested index and 1972 is included. Its comparison requires the value at 1973.",
+      "clause": "range",
+      "conclusion": "The target covers all comparisons within the interval, including those that return no list member.",
+      "definitions": "The upper bound is the largest printed member, not a bound on the existence question.",
+      "dependencies": "The source offset and the full displayed prefix determine the two limits of the formal target.",
+      "hypotheses": "The antecedents restrict the comparison to the stated interval of positive indices.",
+      "nonvacuity": "The independent calculation exhausts exactly this interval before separately extending the search.",
+      "quantifiers": "The biconditional is required for every natural index from one through 1972 inclusive.",
+      "scope_and_credit": "This is a finite formalization of the data in lines two through five, not an extrapolation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the first index the equality is between two zeros. At index two the counts differ.",
+      "clause": "equal",
+      "conclusion": "Every listed member gives an equality, and every equality in the interval must occur in the list.",
+      "definitions": "The two counts are the same defined function evaluated at one index and its immediate successor.",
+      "dependencies": "The inclusive successor calculation, exact unordered count and literal reference list determine both directions.",
+      "hypotheses": "An index must satisfy the given positive inclusive bounds before applying the biconditional.",
+      "nonvacuity": "The direct enumerator and the exact prime-indicator convolution recover the same fifty-five equalities.",
+      "quantifiers": "The membership criterion is asserted in both directions for every index in the finite interval.",
+      "scope_and_credit": "Hasler’s line five states the comparison rule, and the two-direction check turns the printed prefix into an exact result.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2590900c2a09dba8e9c35f786fffcabedf30002d40f51f22b0a59eae39c3bb17",
+  "repository": "lean4human/L4H-20261226-050216-E7A1-HaslerEqualGoldbachCountsTable",
+  "reviewer_operation": "site-review-ihttKkvO9-3OLGpKU2sPVcjgJunXdzkuvmDvXHoBgEs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The audit covers the unordered odd-prime count, the exact complementary addend, the three source rows and their order, the full inclusive index range and both directions of membership. Direct enumeration and a separate exact convolution verify every displayed equality and every omitted index.",
+  "source_digest": "e866e73f2b24e5023f74ec63c117bfd43ceb9e71ba53f236f0b2e55cab2bc758",
+  "target_id": "proposition"
+}
